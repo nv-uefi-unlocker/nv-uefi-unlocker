@@ -1,0 +1,149 @@
+# external reference clones (see AGENTS.md §4)
+/reference/
+
+# rust
+/target/
+**/*.rs.bk
+
+# asset pipeline: NVIDIA-derived blobs never enter git (constitution §6)
+/assets/in/
+/assets/out/
+/assets/work/
+*.rom
+*.bin
+gsp_ga10x*
+firmware-*.run
+nvidia-utils*.tar.*
+
+# keys / decrypted / generated payloads never enter git
+*.key
+*.pem
+*.cer
+*.der
+*.crt
+*.pfx
+*.p12
+MOK.*
+route-b/
+payload_*
+
+# qemu runtime artifacts (evidence copies live under docs/evidence/)
+/sim/qemu/run/
+/sim/qemu/usbroot/
+/sim/qemu/preserve-run/
+/sim/qemu/preserve-usbroot/
+
+# qemu disk image (test fixture, may contain firmware copies)
+/sim/qemu/usb.img
+/sim/qemu/preserve.img
+
+# local IDE / agent session state
+/.idea/
+/.zcode/
+
+# local release artifacts (only the make-* scripts and release notes are
+# tracked; rebuilt binaries, zips and per-run stick roots stay local and are
+# distributed via GitHub Releases)
+/release/*.zip
+/release/*.exe
+/release/*.exe.*
+/release/*.efi
+/release/*.efi.*
+/release/*.EFI
+/release/*.EFI.*
+/release/SHA256SUMS*
+/release/usbroot*/
+/release/v*/
+/release/inputs/
+/release/assets-tu10x/
+/release/assets-x86_64-*
+/release/falcgen-*
+/release/ssdiag-*
+/release/pe-sbat-*
+romcore/testdata/
+
+# working drafts (notes and reply drafts, kept local)
+/docs/drafts/
+/inputs/
+
+# maker run outputs: repo-root stick layout + test-copy harness fixture
+# (same class as /release/usbroot*/ above, at the repo root where the
+# README examples and the harness default land)
+/usbroot/
+/.relcheck/
+
+# working scratch: issue drafts/replies, patch scripts, upstream PR staging,
+# IDE files - conversation-local, never project artifacts
+/.issue*
+/.patches/
+/.upstream-pr/
+/.idea/
+
+# discussion drafts/replies + session extracts - same class as /.issue* above:
+# conversation-local scratch, never project artifacts. Durable evidence is
+# archived under docs/evidence/ instead.
+/.d[0-9]*
+/.discussions*
+/.sess-*
+
+# local bench packs / loader test personas (conversation-local scratch, never
+# project artifacts; payloads/logs stay local, evidence archives live under
+# docs/evidence/)
+/.ad10x-bench/
+/.ini-test-personas/
+
+# python / patch / build leftovers - never project artifacts
+__pycache__/
+*.rej
+/tools/falcgen/target-*/
+
+# conversation-local mirror/verify working copies and temporary evidence
+# scratch (durable evidence is archived explicitly under docs/evidence/)
+/git-reponv-*/
+/.tmp-*
+/appends/
+
+# local session scratch at repo root (conversation-local; never project artifacts)
+/.90hx-*/
+/.ad107-*/
+/.ampere-*/
+/.asus-*/
+/.bios-*/
+/.closereplies/
+/.cmp*/
+/.compat-audit/
+/.crash-*/
+/.edk2-*/
+/.fw-*/
+/.g614*/
+/.ga100*/
+/.ga102-*/
+/.gist-*/
+/.gsp621-*/
+/.ida-*/
+/.llt-*/
+/.pr309-*/
+/.qemu-*/
+/.rc*
+/.retire*
+/.scorpions-*/
+/.target-*/
+/.tflops-*/
+/.tu-bench/
+/.usb-backup/
+/.v215-*/
+/.y9000k-*/
+/.c[0-9]*.txt
+/.i[0-9]*
+/.ja-comments-all.txt
+/.ssdiag-admin-*.txt
+/.uefi-ebs.txt
+/.v2110diag-notes.bilingual.md
+/Append
+/SHA256SUMS.txt
+/assets-x86_64-linux.tmp
+/nul
+/release/diag-unlock.py
+/sim/qemu/edk2-x86_64-code.fd
+/sim/qemu/probe.log
+/tools/ssdiag/pmxdrv.sys.i64

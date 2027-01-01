@@ -1,0 +1,1 @@
+Install nv-uefi-unlocker - UEFI pre-driver NVIDIA GPU unlocker (SS+rebar+GPC/TPC etc.) for Windows, Linux, Hackintosh and all EFI-bootable systems (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen payload; verified on most RTX 20/30/40 & GTX 16.
